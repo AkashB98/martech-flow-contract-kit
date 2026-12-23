@@ -1,0 +1,233 @@
+{
+  "breaks": {
+    "CONSENT_DROPPED": {
+      "counts": {
+        "crm_count": 100,
+        "source_count": 100,
+        "warehouse_count": 100,
+        "warehouse_unique_ids": 100
+      },
+      "findings": [
+        {
+          "affected_count": 20,
+          "affected_ids": [
+            "rec-0001",
+            "rec-0006",
+            "rec-0011",
+            "rec-0016",
+            "rec-0021",
+            "rec-0026",
+            "rec-0031",
+            "rec-0036",
+            "rec-0041",
+            "rec-0046",
+            "rec-0051",
+            "rec-0056",
+            "rec-0061",
+            "rec-0066",
+            "rec-0071",
+            "rec-0076",
+            "rec-0081",
+            "rec-0086",
+            "rec-0091",
+            "rec-0096"
+          ],
+          "code": "CONSENT_DROPPED",
+          "hop": "source->crm",
+          "pipeline_impact_usd": -3000
+        }
+      ],
+      "total_misreported_usd": -3000
+    },
+    "DUPLICATE_SYNC": {
+      "counts": {
+        "crm_count": 100,
+        "source_count": 100,
+        "warehouse_count": 110,
+        "warehouse_unique_ids": 100
+      },
+      "findings": [
+        {
+          "affected_count": 10,
+          "affected_ids": [
+            "rec-0007",
+            "rec-0017",
+            "rec-0027",
+            "rec-0037",
+            "rec-0047",
+            "rec-0057",
+            "rec-0067",
+            "rec-0077",
+            "rec-0087",
+            "rec-0097"
+          ],
+          "code": "DUPLICATE_SYNC",
+          "hop": "crm->warehouse",
+          "pipeline_impact_usd": 2000
+        }
+      ],
+      "total_misreported_usd": 2000
+    },
+    "FIELD_REMAPPED": {
+      "counts": {
+        "crm_count": 100,
+        "source_count": 100,
+        "warehouse_count": 100,
+        "warehouse_unique_ids": 100
+      },
+      "findings": [
+        {
+          "affected_count": 100,
+          "affected_ids": [
+            "rec-0000",
+            "rec-0001",
+            "rec-0002",
+            "rec-0003",
+            "rec-0004",
+            "rec-0005",
+            "rec-0006",
+            "rec-0007",
+            "rec-0008",
+            "rec-0009",
+            "rec-0010",
+            "rec-0011",
+            "rec-0012",
+            "rec-0013",
+            "rec-0014",
+            "rec-0015",
+            "rec-0016",
+            "rec-0017",
+            "rec-0018",
+            "rec-0019",
+            "rec-0020",
+            "rec-0021",
+            "rec-0022",
+            "rec-0023",
+            "rec-0024",
+            "rec-0025",
+            "rec-0026",
+            "rec-0027",
+            "rec-0028",
+            "rec-0029",
+            "rec-0030",
+            "rec-0031",
+            "rec-0032",
+            "rec-0033",
+            "rec-0034",
+            "rec-0035",
+            "rec-0036",
+            "rec-0037",
+            "rec-0038",
+            "rec-0039",
+            "rec-0040",
+            "rec-0041",
+            "rec-0042",
+            "rec-0043",
+            "rec-0044",
+            "rec-0045",
+            "rec-0046",
+            "rec-0047",
+            "rec-0048",
+            "rec-0049",
+            "rec-0050",
+            "rec-0051",
+            "rec-0052",
+            "rec-0053",
+            "rec-0054",
+            "rec-0055",
+            "rec-0056",
+            "rec-0057",
+            "rec-0058",
+            "rec-0059",
+            "rec-0060",
+            "rec-0061",
+            "rec-0062",
+            "rec-0063",
+            "rec-0064",
+            "rec-0065",
+            "rec-0066",
+            "rec-0067",
+            "rec-0068",
+            "rec-0069",
+            "rec-0070",
+            "rec-0071",
+            "rec-0072",
+            "rec-0073",
+            "rec-0074",
+            "rec-0075",
+            "rec-0076",
+            "rec-0077",
+            "rec-0078",
+            "rec-0079",
+            "rec-0080",
+            "rec-0081",
+            "rec-0082",
+            "rec-0083",
+            "rec-0084",
+            "rec-0085",
+            "rec-0086",
+            "rec-0087",
+            "rec-0088",
+            "rec-0089",
+            "rec-0090",
+            "rec-0091",
+            "rec-0092",
+            "rec-0093",
+            "rec-0094",
+            "rec-0095",
+            "rec-0096",
+            "rec-0097",
+            "rec-0098",
+            "rec-0099"
+          ],
+          "code": "FIELD_REMAPPED",
+          "hop": "source->crm",
+          "pipeline_impact_usd": -20000
+        }
+      ],
+      "total_misreported_usd": -20000
+    },
+    "RECORDS_DROPPED": {
+      "counts": {
+        "crm_count": 90,
+        "source_count": 100,
+        "warehouse_count": 90,
+        "warehouse_unique_ids": 90
+      },
+      "findings": [
+        {
+          "affected_count": 10,
+          "affected_ids": [
+            "rec-0003",
+            "rec-0013",
+            "rec-0023",
+            "rec-0033",
+            "rec-0043",
+            "rec-0053",
+            "rec-0063",
+            "rec-0073",
+            "rec-0083",
+            "rec-0093"
+          ],
+          "code": "RECORDS_DROPPED",
+          "hop": "source->crm",
+          "pipeline_impact_usd": -2500
+        }
+      ],
+      "total_misreported_usd": -2500
+    }
+  },
+  "clean": {
+    "counts": {
+      "crm_count": 100,
+      "source_count": 100,
+      "warehouse_count": 100,
+      "warehouse_unique_ids": 100
+    },
+    "findings": [],
+    "total_misreported_usd": 0
+  },
+  "kit": "martech-flow-contract-kit",
+  "n_records": 100,
+  "true_pipeline_usd": 20000
+}
